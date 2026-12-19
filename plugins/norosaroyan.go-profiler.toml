@@ -7,6 +7,6 @@ package = "https://github.com/NoroSaroyan/openidea-go-profiler/releases/download
 sha256 = "59cae7331b0f2360ab432b2f895ef000e9bb033840d9084aca87d31b15c49784"
 
 [[versions]]
-version = "0.9.0-dev.2"
-package = "https://github.com/NoroSaroyan/openidea-go-profiler/releases/download/v0.9.0-dev.2/norosaroyan.go-profiler-0.9.0-dev.2.oiplugin"
-sha256 = "8aba34a5e0d47911b5b268bb9e243b81d3fe1dcfe086f1076ac8da0b873c580f"
+version = "0.9.0-dev.3"
+package = "https://github.com/NoroSaroyan/openidea-go-profiler/releases/download/v0.9.0-dev.3/norosaroyan.go-profiler-0.9.0-dev.3.oiplugin"
+sha256 = "3cef0a6e2eb2b6f8800bf85db31a43d50356acc2c63640153db19e9212f38ca3"

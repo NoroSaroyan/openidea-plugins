@@ -1,0 +1,12 @@
+repository = "https://github.com/NoroSaroyan/openidea-git-commit-guard"
+suggest = [".gitignore", ".pre-commit-config.yaml", ".gitleaks.toml", ".env", ".env.local"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/NoroSaroyan/openidea-git-commit-guard/releases/download/v0.1.0/norosaroyan.git-commit-guard-0.1.0.oiplugin"
+sha256 = "866a0a2c09f441239e1d02589ec1c1c8ef1a30079f112c7e0e56c4a1dd203ab2"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/NoroSaroyan/openidea-git-commit-guard/releases/download/v0.1.1/norosaroyan.git-commit-guard-0.1.1.oiplugin"
+sha256 = "f453d7c4e80985e9ebd61b8fa5c2e607950532bf5bdd5de982627ba09183d747"

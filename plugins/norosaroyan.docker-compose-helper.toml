@@ -1,0 +1,12 @@
+repository = "https://github.com/NoroSaroyan/openidea-docker-compose-helper"
+suggest = ["compose.yaml", "compose.yml", "docker-compose.yaml", "docker-compose.yml", "compose.override.yaml", "compose.override.yml", "docker-compose.override.yaml", "docker-compose.override.yml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/NoroSaroyan/openidea-docker-compose-helper/releases/download/v0.1.0/norosaroyan.docker-compose-helper-0.1.0.oiplugin"
+sha256 = "378d089288ae3bdcc051da5ee3460288a514b70cc1f0540e209db8d63306d908"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/NoroSaroyan/openidea-docker-compose-helper/releases/download/v0.1.1/norosaroyan.docker-compose-helper-0.1.1.oiplugin"
+sha256 = "606055fa87d0f8c6a6382d224134bb72f0c56c2f8cfa7f22b9637d940653a7aa"
